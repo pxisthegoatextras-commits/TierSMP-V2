@@ -1,0 +1,15 @@
+# Black tab-list skin for invisible S-tier players (optional).
+# Minecraft only loads skins that Mojang has signed, so make one:
+#   1. Go to https://mineskin.org and upload black_skin.png (a solid black skin)
+#   2. Copy the "value" and "signature" it gives you into the two lines below
+#   3. Restart the server or run /tier reload
+# Leave "value" empty to skip the skin change (the glitched tab name still works).
+invisible-skin:
+  value: ""
+  signature: ""
+
+# Song for B-tier's Lava Chicken (shift+F), cut off after 15 seconds.
+# The real song needs a resource pack: put its sound event name here (e.g. "yourpack:lava_chicken").
+# Default is a vanilla disc so it works without a pack.
+lava-chicken:
+  sound: "minecraft:music_disc.pigstep"
